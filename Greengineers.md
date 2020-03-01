@@ -3,9 +3,9 @@
 ### Camilo Eduardo Cruz Gutierrez
 ### Daniel Andrés Mendoza Perez
 ### Juan Sebastián León Suarez
-![](Imagenes\JuanLeon.jpg)
+![](\Imagenes\JuanLeon.jpg)
 ### Kevin Stid Peláez Nimisica
-![](Imagenes\Kevin_Pelaez.jpeg)
+![](\Imagenes\Kevin_Pelaez.jpeg)
 
 ### María Fernanda Garcés Cala
 
