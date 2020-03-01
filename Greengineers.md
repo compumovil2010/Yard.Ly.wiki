@@ -1,7 +1,7 @@
 # Yard.ly
 ## Integrantes
 ### Camilo Eduardo Cruz Gutierrez
-![](Imagenes/)
+![](Imagenes/Capturacompu.jpg)
 ### Daniel Andrés Mendoza Perez
 ![](Imagenes/)
 ### Juan Sebastián León Suarez
