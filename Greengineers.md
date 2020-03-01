@@ -1,11 +1,12 @@
 # Yard.ly
 ## Integrantes
 ### Camilo Eduardo Cruz Gutierrez
-![](Imagenes/Capturacompu.jpg)
+![](Imagenes/Capturacompu.PNG)
 ### Daniel Andrés Mendoza Perez
 ![](Imagenes/)
 ### Juan Sebastián León Suarez
 ![](Imagenes/JuanLeon.jpg)
+> Estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana con énfasis en Sistemas Inteligentes y Construcción de Software. Actualmente cursa 8vo semestre y hace parte del equipo de desarrollo de Greenginers.
 ### Kevin Stid Peláez Nimisica
 ![](Imagenes/Kevin_Pelaez.jpg )
 
