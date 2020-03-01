@@ -6,6 +6,7 @@
 ![](Imagenes/JuanLeon.jpg)
 ### Kevin Stid Peláez Nimisica
 ![](Imagenes/Kevin_Pelaez.jpeg)
+Estudiante de ingeniería de sistemas 
 
 ### María Fernanda Garcés Cala
 
