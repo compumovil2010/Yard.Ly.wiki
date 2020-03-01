@@ -3,9 +3,10 @@
 ### Camilo Eduardo Cruz Gutierrez
 ### Daniel Andrés Mendoza Perez
 ### Juan Sebastián León Suarez
-![](C:\Users\juans\Desktop\0.jpg)
+![](Imagenes/JuanLeon.jpg)
 ### Kevin Stid Peláez Nimisica
-![](Imagenes\Kevin_Pelaez)
+![](Imagenes/Kevin_Pelaez.jpeg)
+
 ### María Fernanda Garcés Cala
 
 
