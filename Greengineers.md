@@ -1,13 +1,14 @@
 # Yard.ly
 ## Integrantes
 ### Camilo Eduardo Cruz Gutierrez
+![](Imagenes/)
 ### Daniel Andrés Mendoza Perez
+![](Imagenes/)
 ### Juan Sebastián León Suarez
 ![](Imagenes/JuanLeon.jpg)
 ### Kevin Stid Peláez Nimisica
-![](Imagenes/Kevin_Pelaez.jpeg {width=100pxpx height=200px})
-Estudiante de ingeniería de sistemas 
-
+![](Imagenes/Kevin_Pelaez.jpeg )
 ### María Fernanda Garcés Cala
+![](Imagenes/)
 
 
