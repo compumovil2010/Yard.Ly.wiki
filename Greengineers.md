@@ -7,7 +7,7 @@
 ### Juan Sebastián León Suarez
 ![](Imagenes/JuanLeon.jpg)
 ### Kevin Stid Peláez Nimisica
-![](Imagenes/Kevin_Pelaez.jpeg )
+![](Imagenes/Kevin_Pelaez.jpg )
 ### María Fernanda Garcés Cala
 ![](Imagenes/)
 
