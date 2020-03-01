@@ -1,6 +1,6 @@
 # Yard.ly
-##¿Que es Yard.ly?
-#Greenginers
+## ¿Que es Yard.ly?
+# Greenginers
 ## Integrantes
 ### Camilo Eduardo Cruz Gutierrez
 ![](Imagenes/Capturacompu.PNG)
