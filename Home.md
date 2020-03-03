@@ -16,6 +16,6 @@
 > Estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana con énfasis en construcción de software, hace parte del equipo de desarrollo del equipo greengineers para el desarrollo de una aplicación móvil que busca aumentar la sostenibilidad de las acciones diarias.
 ### María Fernanda Garcés Cala
 ![](Imagenes/MafeG.jpg)
-> Estudiante de 8vo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana con énfasis en Computación Gráfica y Construcción de Software. Hace parte del equipo Greenginers.
+> Estudiante de 8vo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana con énfasis en Computación Gráfica y Construcción de Software. Hace parte del equipo de desarrollo Greenginers.
 
 
