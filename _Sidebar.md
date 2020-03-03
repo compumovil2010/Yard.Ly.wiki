@@ -1,5 +1,5 @@
   * [Home](https://github.com/compumovil2010/Yard.Ly/wiki/Home)
-  * [Entregables](https://github.com/compumovil2010/Yard.Ly/wiki/)
+  * [Entregables](https://github.com/compumovil2010/Yard.Ly/wiki/#)
     * [Casos de Uso](https://github.com/compumovil2010/Yard.Ly/wiki/Diagrama-de-Casos-de-Uso)
     * [Diagrama de Clases](https://github.com/compumovil2010/Yard.Ly/wiki/Diagrama-de-Clases)
     * [Mockups](https://github.com/compumovil2010/Yard.Ly/wiki/MockUps)
