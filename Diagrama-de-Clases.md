@@ -3,3 +3,4 @@ En esta sección podrá encontrar el diagrama de clases de Yard.ly. Estas clases
 
 ![](Imagenes/Diagramas/Clases.jpg)
 > Estas son las clases utilizadas para Yard.Ly.
+> Ver EAPX: [Diagrama de Clases](Documentos/Yard.ly.eapx)
