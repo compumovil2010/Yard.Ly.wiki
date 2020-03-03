@@ -3,3 +3,4 @@ En esta sección podrá encontrar el diagrama de casos de uso de Yard.ly en conj
 
 ![](Imagenes/Diagramas/UseCaseModel.jpg)
 > Ver [Documentación de Casos de Uso](Documentos/CUYL.docx)
+> Ver EAPX: [Diagrama de Casos de Uso](Documentos/Yard.ly.eapx)
