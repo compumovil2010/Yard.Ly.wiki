@@ -5,7 +5,7 @@ Yard.ly es una aplicación móvil basada en Android, inspirada en las problemát
 
 Yard.ly es desarrollada por el equipo de estudiantes Javerianos: Greenginers.
 
-## Funcionalidades
+## Algunas Funcionalidades
   * El usuario, el domiciliario y la empresa tendrán un usuario con contraseña para el acceso a la plataforma, podrán autenticarse vía huella digital.
   * La empresa administrará un catalogo de productos 
   * El usuario podrá acceder a la información de las empresas y sus productos con el fin de comprar uno o varios de estos.
@@ -14,4 +14,5 @@ Yard.ly es desarrollada por el equipo de estudiantes Javerianos: Greenginers.
   * El usuario podrá buscar productos a partir de palabras clave asociadas
   * Las empresas y sus productos serán calificadas por los usuarios
   * El sistema recomendara al usuario nuevos productos a partir de sus calificaciones a productos anteriores.
+> Para ver las demas remitirse a la seccion de [Casos de Uso](https://github.com/compumovil2010/Yard.Ly/wiki/Diagrama)
 
