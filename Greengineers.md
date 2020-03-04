@@ -1,6 +1,7 @@
 ## Integrantes
 ### Camilo Eduardo Cruz Gutierrez
 ![](Imagenes/Capturacompu.PNG)
+>Estudiante de septimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software. Actualmente hace parte del equipo de desarrollo de Greenginers.
 ### Daniel Andrés Mendoza Perez
 ![](Imagenes/foto_compumov.jpeg)
 > Estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana con énfasis en Sistemas Inteligentes y Construcción de Software.Actualmente hace parte del equipo de desarrollo de Greenginers. 
