@@ -14,5 +14,5 @@ Yard.ly es desarrollada por el equipo de estudiantes Javerianos: Greenginers.
   * El usuario podrá buscar productos a partir de palabras clave asociadas
   * Las empresas y sus productos serán calificadas por los usuarios
   * El sistema recomendara al usuario nuevos productos a partir de sus calificaciones a productos anteriores.
-> Para ver las demas remitirse a la seccion de [Casos de Uso](https://github.com/compumovil2010/Yard.Ly/wiki/Diagrama)
+> Para ver las demas remitirse a la seccion de [Casos de Uso](https://github.com/compumovil2010/Yard.Ly/wiki/Diagrama-de-Casos-de-Uso)
 
