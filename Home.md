@@ -11,5 +11,7 @@ Yard.ly es desarrollada por el equipo de estudiantes Javerianos: Greenginers.
   * El usuario podrá acceder a la información de las empresas y sus productos con el fin de comprar uno o varios de estos.
   * La empresa podrá revisar los pedidos realizados por los usuarios y asignar domiciliarios a estos.
   * Tanto el usuario como el domiciliario estarán en la capacidad de hacer seguimiento a la ubicación del pedido y su estado, de igual manera podrán intercambiar mensajes en un chat.
-
+  * El usuario podrá buscar productos a partir de palabras clave asociadas
+  * Las empresas y sus productos serán calificadas por los usuarios
+  * El sistema recomendara al usuario nuevos productos a partir de sus calificaciones a productos anteriores.
 
