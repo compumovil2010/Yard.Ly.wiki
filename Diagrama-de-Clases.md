@@ -6,5 +6,6 @@ En esta sección podrá encontrar el diagrama de clases de Yard.ly. Estas clases
 
 ## V2.0
 ![](Imagenes/Diagramas/Clases2.jpg)
-> Este es el diagrama de clases para la segunda entrega. A pesar de que no se recibieron comentarios al respecto, al desarrollar el proyecto las clases fueron refinándose para poder ser manejas y almacenadas de manera correcta en FireBase.
+> Este es el diagrama de clases para la segunda entrega. Se mantiene muy similar al de la primera entrega, ya que no se recibieron comentarios al respecto. Sin embargo, para la entrega final se espera refinar aun mas las clases de manera que puedan ser manejadass y almacenadas de manera correcta  y sencilla en FireBase.
+#
 > Ver EAPX: [Diagrama de Clases](Documentos/Yard.ly.eapx)
